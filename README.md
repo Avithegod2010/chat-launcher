@@ -2,9 +2,9 @@
 
 <h1>Chat Launcher</h1>
 
-<p><strong>Enter a phone number, choose a messenger and start chatting.</strong></p>
+<p><strong>Open a chat from a phone number without saving it to your contacts.</strong></p>
 
-<p><strong><a href="https://avithegod2010.github.io/chat-launcher/">💬 Open Chat Launcher</a></strong> · <a href="#install">⬇️ Install on Android or Windows</a> · <a href="#privacy">🔒 Privacy</a></p>
+<p><strong><a href="https://avithegod2010.github.io/chat-launcher/">💬 Open Chat Launcher</a></strong> · <a href="https://github.com/Avithegod2010/chat-launcher/releases/tag/v2.0.2">Android APK</a> · <a href="https://github.com/Avithegod2010/chat-launcher/releases/tag/desktop-v2.1.0">Windows downloads</a> · <a href="#privacy">🔒 Privacy</a></p>
 
 </div>
 
