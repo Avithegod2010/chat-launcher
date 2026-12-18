@@ -56,7 +56,7 @@ Paste or type a number and Chat Launcher detects the country from its dial code.
 - 📊 **Local-only usage dashboard** — chats launched all-time and this month, top apps, on-device only
 - 🛟 **Error boundary** — unexpected failures surface a toast with a reload action instead of a dead page
 - 📲 **Installable PWA** — service-worker precache, offline from second visit, update toast, share-target support
-- 🔗 **Deep links** — `?number=+15551234567&text=hi&app=whatsapp` opens pre-filled
+- 🔗 **Deep links** — `?number=%2B15551234567&text=hi&app=whatsapp` opens pre-filled
 - 🤖 **Android shell extras** — contact picker (with photos), history-driven launcher shortcuts, **home-screen widget**, **Quick Settings tile**, **share-in from any app**, scheduled-chat notifications
 - 🧩 **Browser extension** (`extension/`) — select or right-click any number on any page to launch it
 - 🖥️ **Desktop shell** — Tauri app (`desktop/`) with global hotkey, **tray icon** and a **clipboard watcher** (copy a number anywhere → launcher opens)
